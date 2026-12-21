@@ -1,0 +1,1098 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- =========================================================================
+       HOW TO UPDATE: CLINIC NAME & SEO DETAILS
+       Change "ClinicConnect" and the description below to match your clinic.
+  ========================================================================== -->
+  <title>ClinicConnect — Modern Multispecialty Healthcare &amp; Patient Intake</title>
+  <meta name="description" content="ClinicConnect is a modern, patient-first multispecialty outpatient clinic offering General Consultation, Cardiology, Dermatology, Pediatrics, Dental Care, and Diagnostics. Request an appointment online." />
+  <meta name="theme-color" content="#0D9488" />
+
+  <!-- Favicon (relative path works both locally and on GitHub Pages) -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+
+  <!-- Google Fonts: Plus Jakarta Sans (Headings) & Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5.3.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+
+  <!-- Font Awesome 6.5.2 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Accessible Skip Link -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- =========================================================================
+       1. NAVIGATION BAR
+       HOW TO UPDATE: Change the clinic brand text ("ClinicConnect") and menu
+       labels below. Keep href values matching section IDs on this page.
+  ========================================================================== -->
+  <header class="site-header sticky-top" id="siteHeader">
+    <nav class="navbar navbar-expand-lg navbar-light py-3" aria-label="Primary Navigation">
+      <div class="container">
+        <!-- Brand Logo -->
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#home" aria-label="ClinicConnect Home">
+          <span class="brand-emblem" aria-hidden="true">
+            <svg viewBox="0 0 40 40" width="36" height="36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="navBrandGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#0D9488"/>
+                  <stop offset="100%" stop-color="#0284C7"/>
+                </linearGradient>
+              </defs>
+              <rect width="40" height="40" rx="11" fill="url(#navBrandGrad)"/>
+              <path d="M16.5 9.5h7v7h7v7h-7v7h-7v-7h-7v-7h7v-7z" fill="#FFFFFF"/>
+              <path d="M10.5 20h4.5l2.2-4.2 3.1 8.4 2.2-4.2h7" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="brand-wordmark">Clinic<span class="brand-accent">Connect</span></span>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#primaryNavMenu" aria-controls="primaryNavMenu" aria-expanded="false" aria-label="Toggle navigation menu">
+          <i class="fa-solid fa-bars toggler-icon-open" aria-hidden="true"></i>
+          <i class="fa-solid fa-xmark toggler-icon-close d-none" aria-hidden="true"></i>
+        </button>
+
+        <!-- Nav Links & CTA -->
+        <div class="collapse navbar-collapse" id="primaryNavMenu">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+            <li class="nav-item">
+              <a class="nav-link active" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#services">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#doctors">Doctors</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+          <div class="d-flex flex-column flex-lg-row align-items-lg-center gap-2 mt-2 mt-lg-0">
+            <a href="tel:+918041237890" class="nav-phone-link d-none d-xl-inline-flex align-items-center gap-2" aria-label="Call ClinicConnect">
+              <i class="fa-solid fa-phone-volume" aria-hidden="true"></i>
+              <span>+91 80 4123 7890</span>
+            </a>
+            <a href="#book-appointment" class="btn btn-primary-teal btn-nav-cta">
+              <i class="fa-regular fa-calendar-check me-2" aria-hidden="true"></i>Book Appointment
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================================
+         2. HERO SECTION
+         HOW TO UPDATE: Edit the badge, headline, introduction paragraph, and
+         sample clinic stats below. Replace assets/images/hero-clinic.jpg to
+         swap the main clinic photograph.
+    ========================================================================== -->
+    <section class="hero-section" id="home">
+      <div class="hero-bg-glow" aria-hidden="true"></div>
+      <div class="container position-relative">
+        <div class="row align-items-center g-5">
+          <!-- Hero Text Column -->
+          <div class="col-lg-6 reveal">
+            <div class="hero-badge mb-3">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span>Trusted Multispecialty Outpatient Clinic</span>
+            </div>
+
+            <h1 class="hero-title mb-4">Your Health, <span class="text-gradient">Our Priority</span></h1>
+
+            <p class="hero-subtitle mb-4">
+              Compassionate, evidence-based healthcare for every stage of life. From preventive checkups to specialist consultations, ClinicConnect brings experienced doctors, modern diagnostics, and easy appointment requests under one welcoming roof.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3 mb-5">
+              <a href="#book-appointment" class="btn btn-primary-teal btn-lg">
+                <i class="fa-regular fa-calendar-plus me-2" aria-hidden="true"></i>Book Appointment
+              </a>
+              <a href="#services" class="btn btn-outline-teal btn-lg">
+                Explore Services <i class="fa-solid fa-arrow-right ms-2" aria-hidden="true"></i>
+              </a>
+            </div>
+
+            <!-- Sample Clinic Highlights (Illustrative demo figures) -->
+            <div class="hero-metrics row g-3 pt-4 border-top">
+              <div class="col-4">
+                <div class="metric-value">15+</div>
+                <div class="metric-label">Years Caring for Families</div>
+              </div>
+              <div class="col-4">
+                <div class="metric-value">12k+</div>
+                <div class="metric-label">Patients Served</div>
+              </div>
+              <div class="col-4">
+                <div class="metric-value">6</div>
+                <div class="metric-label">Core Specialties</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Image Column -->
+          <div class="col-lg-6 reveal reveal-delay-1">
+            <div class="hero-media-wrapper">
+              <div class="hero-image-card">
+                <img
+                  src="assets/images/hero-clinic.jpg"
+                  alt="Smiling doctor consulting with a patient inside a bright modern ClinicConnect room"
+                  class="img-fluid w-100 hero-img"
+                  width="800"
+                  height="600"
+                />
+              </div>
+
+              <!-- Floating Highlight Card 1 -->
+              <div class="hero-float-card float-top-right">
+                <div class="float-icon bg-teal-soft text-teal">
+                  <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+                </div>
+                <div>
+                  <div class="float-title">Same-Week Visits</div>
+                  <div class="float-sub">Mon – Sat availability</div>
+                </div>
+              </div>
+
+              <!-- Floating Highlight Card 2 -->
+              <div class="hero-float-card float-bottom-left">
+                <div class="float-icon bg-sky-soft text-sky">
+                  <i class="fa-solid fa-star" aria-hidden="true"></i>
+                </div>
+                <div>
+                  <div class="float-title">4.9 / 5 Patient Rating</div>
+                  <div class="float-sub">Sample clinic feedback</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         3. ABOUT US SECTION
+         HOW TO UPDATE: Edit the clinic story, Mission, Vision, and care pillars
+         below. Replace assets/images/about-clinic.jpg with your own photo.
+    ========================================================================== -->
+    <section class="section-padding bg-white" id="about">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <!-- Facility Image -->
+          <div class="col-lg-6 reveal">
+            <div class="about-media-wrapper">
+              <img
+                src="assets/images/about-clinic.jpg"
+                alt="Bright, serene waiting lounge and modern glass-walled consultation rooms at ClinicConnect"
+                class="img-fluid rounded-4 shadow-sm w-100 about-img"
+                width="800"
+                height="600"
+              />
+              <div class="about-caption-card">
+                <i class="fa-solid fa-shield-heart text-teal me-2" aria-hidden="true"></i>
+                <div>
+                  <strong>Calm, Hygienic Outpatient Suites</strong>
+                  <span>Designed around patient comfort &amp; safety</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- About Narrative -->
+          <div class="col-lg-6 reveal reveal-delay-1">
+            <span class="section-eyebrow">About ClinicConnect</span>
+            <h2 class="section-title mb-3">Modern Healthcare Built Around Human Connection</h2>
+            <p class="section-text mb-4">
+              At ClinicConnect, we believe visiting a doctor should feel reassuring, unhurried, and clear. Our neighborhood multispecialty clinic pairs board-certified specialists with up-to-date diagnostic tools so individuals and families receive coordinated care close to home.
+            </p>
+
+            <!-- Mission & Vision Cards -->
+            <div class="row g-3 mb-4">
+              <div class="col-sm-6">
+                <div class="mv-card h-100">
+                  <div class="mv-icon text-teal bg-teal-soft">
+                    <i class="fa-solid fa-bullseye" aria-hidden="true"></i>
+                  </div>
+                  <h3 class="h6 fw-bold mb-2">Our Mission</h3>
+                  <p class="small text-secondary mb-0">
+                    To deliver accessible, transparent, and compassionate outpatient care tailored to every patient’s needs.
+                  </p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="mv-card h-100">
+                  <div class="mv-icon text-sky bg-sky-soft">
+                    <i class="fa-solid fa-eye" aria-hidden="true"></i>
+                  </div>
+                  <h3 class="h6 fw-bold mb-2">Our Vision</h3>
+                  <p class="small text-secondary mb-0">
+                    To be our community’s most trusted partner for preventive health, timely diagnosis, and lifelong wellness.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Key Care Pillars -->
+            <ul class="about-pillars list-unstyled mb-0">
+              <li class="d-flex align-items-start gap-3 mb-3">
+                <span class="pillar-check" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
+                <div>
+                  <strong class="d-block text-ink">Patient-First Healthcare Approach</strong>
+                  <span class="small text-secondary">Longer consultation slots, plain-language explanations, and clear follow-up plans.</span>
+                </div>
+              </li>
+              <li class="d-flex align-items-start gap-3 mb-3">
+                <span class="pillar-check" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
+                <div>
+                  <strong class="d-block text-ink">Experienced, Coordinated Specialists</strong>
+                  <span class="small text-secondary">Physicians collaborating across primary care, heart health, pediatrics, and diagnostics.</span>
+                </div>
+              </li>
+              <li class="d-flex align-items-start gap-3">
+                <span class="pillar-check" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
+                <div>
+                  <strong class="d-block text-ink">Modern, Sanitized Facilities</strong>
+                  <span class="small text-secondary">Bright consultation rooms, on-site lab collection, and streamlined digital intake.</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         4. MEDICAL SERVICES SECTION
+         HOW TO UPDATE: Duplicate, remove, or edit any <div class="col-md-6 ...">
+         card below to update services. Keep data-book-service matching the
+         dropdown <option> text inside the Appointment Booking form.
+    ========================================================================== -->
+    <section class="section-padding bg-mist" id="services">
+      <div class="container">
+        <div class="text-center section-header mx-auto mb-5 reveal">
+          <span class="section-eyebrow">Comprehensive Care</span>
+          <h2 class="section-title mb-3">Our Medical Services</h2>
+          <p class="section-text">
+            Thoughtfully structured outpatient departments covering everyday illnesses, preventive wellness, and specialized consultations for adults and children.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Service 1: General Consultation -->
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="service-card h-100">
+              <div class="service-icon bg-teal-soft text-teal">
+                <i class="fa-solid fa-stethoscope" aria-hidden="true"></i>
+              </div>
+              <h3 class="h5 fw-bold mb-2">General Consultation</h3>
+              <p class="text-secondary small mb-3">
+                Primary care consultations for fever, infections, routine physical exams, preventive screenings, and long-term condition management.
+              </p>
+              <ul class="service-list list-unstyled small mb-4">
+                <li><i class="fa-solid fa-circle-check me-2 text-teal" aria-hidden="true"></i>Annual health checkups</li>
+                <li><i class="fa-solid fa-circle-check me-2 text-teal" aria-hidden="true"></i>Diabetes &amp; BP monitoring</li>
+              </ul>
+              <button type="button" class="btn-service-link mt-auto" data-book-service="General Consultation">
+                Book Consultation <i class="fa-solid fa-arrow-right ms-1" aria-hidden="true"></i>
+              </button>
+            </article>
+          </div>
+
+          <!-- Service 2: Cardiology -->
+          <div class="col-md-6 col-lg-4 reveal reveal-delay-1">
+            <article class="service-card h-100">
+              <div class="service-icon bg-sky-soft text-sky">
+                <i class="fa-solid fa-heart-pulse" aria-hidden="true"></i>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Cardiology</h3>
+              <p class="text-secondary small mb-3">
+                Comprehensive cardiovascular risk evaluation, ECG interpretation, hypertension care, cholesterol management, and heart wellness planning.
+              </p>
+              <ul class="service-list list-unstyled small mb-4">
+                <li><i class="fa-solid fa-circle-check me-2 text-teal" aria-hidden="true"></i>ECG &amp; blood pressure care</li>
+                <li><i class="fa-solid fa-circle-check me-2 text-teal" aria-hidden="true"></i>Preventive heart screenings</li>
+              </ul>
+              <button type="button" class="btn-service-link mt-auto" data-book-service="Cardiology">
+                Book Cardiology <i class="fa-solid fa-arrow-right ms-1" aria-hidden="true"></i>
+              </button>
+            </article>
+          </div>
+
+          <!-- Service 3: Dermatology -->
+          <div class="col-md-6 col-lg-4 reveal reveal-delay-2">
+            <article class="service-card h-100">
+              <div class="service-icon bg-teal-soft text-teal">
+                <i class="fa-solid fa-hand-sparkles" aria-hidden="true"></i>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Dermatology</h3>
+              <p class="text-secondary small mb-3">
+                Clinical skin, hair, and nail care addressing acne, eczema, allergies, fungal infections, scalp concerns, and sun-safety evaluations.
+              </p>
+              <ul class="service-list list-unstyled small mb-4">
+                <li><i class="fa-solid fa-circle-check me-2 text-teal" aria-hidden="true"></i>Acne &amp; allergy management</li>
+                <li><i class="fa-solid fa-circle-check me-2 text-teal" aria-hidden="true"></i>Routine skin checkups</li>
+              </ul>
+              <button type="button" class="btn-service-link mt-auto" data-book-service="Dermatology">
+                Book Dermatology <i class="fa-solid fa-arrow-right ms-1" aria-hidden="true"></i>
+              </button>
+            </article>
+          </div>
+
+          <!-- Service 4: Pediatrics -->
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="service-card h-100">
+              <div class="service-icon bg-sky-soft text-sky">
+                <i class="fa-solid fa-baby" aria-hidden="true"></i>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Pediatrics</h3>
+              <p class="text-secondary small mb-3">
+                Gentle, family-centered medical care for infants, children, and teenagers—covering growth milestones, nutrition guidance, and immunizations.
+              </p>
+              <ul class="service-list list-unstyled small mb-4">
+                <li><i class="fa-solid fa-circle-check me-2 text-teal" aria-hidden="true"></i>Childhood vaccinations</li>
+                <li><i class="fa-solid fa-circle-check me-2 text-teal" aria-hidden="true"></i>Growth &amp; sick-child visits</li>
+              </ul>
+              <button type="button" class="btn-service-link mt-auto" data-book-service="Pediatrics">
+                Book Pediatrics <i class="fa-solid fa-arrow-right ms-1" aria-hidden="true"></i>
+              </button>
+            </article>
+          </div>
+
+          <!-- Service 5: Dental Care -->
+          <div class="col-md-6 col-lg-4 reveal reveal-delay-1">
+            <article class="service-card h-100">
+              <div class="service-icon bg-teal-soft text-teal">
+                <i class="fa-solid fa-tooth" aria-hidden="true"></i>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Dental Care</h3>
+              <p class="text-secondary small mb-3">
+                Modern, pain-conscious oral healthcare including dental checkups, gentle scaling and polishing, tooth-colored fillings, and gum therapy.
+              </p>
+              <ul class="service-list list-unstyled small mb-4">
+                <li><i class="fa-solid fa-circle-check me-2 text-teal" aria-hidden="true"></i>Preventive cleanings</li>
+                <li><i class="fa-solid fa-circle-check me-2 text-teal" aria-hidden="true"></i>Family restorative care</li>
+              </ul>
+              <button type="button" class="btn-service-link mt-auto" data-book-service="Dental Care">
+                Book Dental Care <i class="fa-solid fa-arrow-right ms-1" aria-hidden="true"></i>
+              </button>
+            </article>
+          </div>
+
+          <!-- Service 6: Diagnostic Services -->
+          <div class="col-md-6 col-lg-4 reveal reveal-delay-2">
+            <article class="service-card h-100">
+              <div class="service-icon bg-sky-soft text-sky">
+                <i class="fa-solid fa-microscope" aria-hidden="true"></i>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Diagnostic Services</h3>
+              <p class="text-secondary small mb-3">
+                Convenient on-site sample collection and essential diagnostic panels to support fast, accurate physician-guided treatment decisions.
+              </p>
+              <ul class="service-list list-unstyled small mb-4">
+                <li><i class="fa-solid fa-circle-check me-2 text-teal" aria-hidden="true"></i>Blood, thyroid &amp; lipid tests</li>
+                <li><i class="fa-solid fa-circle-check me-2 text-teal" aria-hidden="true"></i>Doctor-reviewed lab reports</li>
+              </ul>
+              <button type="button" class="btn-service-link mt-auto" data-book-service="Diagnostic Services">
+                Book Diagnostics <i class="fa-solid fa-arrow-right ms-1" aria-hidden="true"></i>
+              </button>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         5. DOCTORS SECTION
+         NOTE: The doctors below are FICTIONAL SAMPLE PROFILES created for this
+         demo website. Replace names, photos (assets/images/doctor-*.jpg),
+         credentials, experience, and schedules with real clinic doctors.
+    ========================================================================== -->
+    <section class="section-padding bg-white" id="doctors">
+      <div class="container">
+        <div class="text-center section-header mx-auto mb-5 reveal">
+          <span class="section-eyebrow">Our Medical Team</span>
+          <h2 class="section-title mb-3">Meet Our Specialists</h2>
+          <p class="section-text">
+            Dedicated physicians committed to listening carefully, explaining every option clearly, and partnering with you on long-term health.
+          </p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+          <!-- Doctor 1 (Fictional Sample Profile) -->
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="doctor-card h-100">
+              <div class="doctor-photo-wrap">
+                <img
+                  src="assets/images/doctor-ananya.jpg"
+                  alt="Portrait of Dr. Ananya Sharma, Senior Cardiologist"
+                  class="img-fluid doctor-img"
+                  width="600"
+                  height="750"
+                />
+                <span class="doctor-exp-badge">14+ Yrs Experience</span>
+              </div>
+              <div class="doctor-body d-flex flex-column">
+                <span class="doctor-dept">Cardiology</span>
+                <h3 class="h5 fw-bold mb-1">Dr. Ananya Sharma</h3>
+                <p class="doctor-cred mb-2">MD, DM Cardiology &bull; Senior Cardiologist</p>
+                <p class="text-secondary small mb-3">
+                  Specializes in preventive cardiology, blood pressure management, lipid disorders, and personalized heart-health screening plans.
+                </p>
+                <div class="doctor-meta small mb-4">
+                  <i class="fa-regular fa-clock text-teal me-1" aria-hidden="true"></i>
+                  Mon, Wed, Fri &bull; 9:30 AM – 4:00 PM
+                </div>
+                <button
+                  type="button"
+                  class="btn btn-outline-teal w-100 mt-auto"
+                  data-book-doctor="Dr. Ananya Sharma"
+                  data-book-service="Cardiology"
+                >
+                  <i class="fa-regular fa-calendar-check me-2" aria-hidden="true"></i>Book with Dr. Sharma
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Doctor 2 (Fictional Sample Profile) -->
+          <div class="col-md-6 col-lg-4 reveal reveal-delay-1">
+            <article class="doctor-card h-100">
+              <div class="doctor-photo-wrap">
+                <img
+                  src="assets/images/doctor-rohan.jpg"
+                  alt="Portrait of Dr. Rohan Mehta, Chief General Physician"
+                  class="img-fluid doctor-img"
+                  width="600"
+                  height="750"
+                />
+                <span class="doctor-exp-badge">11+ Yrs Experience</span>
+              </div>
+              <div class="doctor-body d-flex flex-column">
+                <span class="doctor-dept">General Consultation</span>
+                <h3 class="h5 fw-bold mb-1">Dr. Rohan Mehta</h3>
+                <p class="doctor-cred mb-2">MBBS, MD Internal Medicine &bull; Chief Physician</p>
+                <p class="text-secondary small mb-3">
+                  Focuses on comprehensive adult primary care, diabetes care, seasonal illnesses, preventive checkups, and coordinated referrals.
+                </p>
+                <div class="doctor-meta small mb-4">
+                  <i class="fa-regular fa-clock text-teal me-1" aria-hidden="true"></i>
+                  Mon – Sat &bull; 9:00 AM – 6:30 PM
+                </div>
+                <button
+                  type="button"
+                  class="btn btn-outline-teal w-100 mt-auto"
+                  data-book-doctor="Dr. Rohan Mehta"
+                  data-book-service="General Consultation"
+                >
+                  <i class="fa-regular fa-calendar-check me-2" aria-hidden="true"></i>Book with Dr. Mehta
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Doctor 3 (Fictional Sample Profile) -->
+          <div class="col-md-6 col-lg-4 reveal reveal-delay-2">
+            <article class="doctor-card h-100">
+              <div class="doctor-photo-wrap">
+                <img
+                  src="assets/images/doctor-priya.jpg"
+                  alt="Portrait of Dr. Priya Nair, Lead Pediatrician"
+                  class="img-fluid doctor-img"
+                  width="600"
+                  height="750"
+                />
+                <span class="doctor-exp-badge">9+ Yrs Experience</span>
+              </div>
+              <div class="doctor-body d-flex flex-column">
+                <span class="doctor-dept">Pediatrics</span>
+                <h3 class="h5 fw-bold mb-1">Dr. Priya Nair</h3>
+                <p class="doctor-cred mb-2">MBBS, DCH, MD Pediatrics &bull; Lead Pediatrician</p>
+                <p class="text-secondary small mb-3">
+                  Dedicated to newborn wellness, childhood immunizations, developmental assessments, nutrition counseling, and gentle sick visits.
+                </p>
+                <div class="doctor-meta small mb-4">
+                  <i class="fa-regular fa-clock text-teal me-1" aria-hidden="true"></i>
+                  Tue – Sat &bull; 10:00 AM – 5:30 PM
+                </div>
+                <button
+                  type="button"
+                  class="btn btn-outline-teal w-100 mt-auto"
+                  data-book-doctor="Dr. Priya Nair"
+                  data-book-service="Pediatrics"
+                >
+                  <i class="fa-regular fa-calendar-check me-2" aria-hidden="true"></i>Book with Dr. Nair
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+        <p class="text-center text-muted small mt-4 mb-0">
+          <em>Note: The doctor profiles above are fictional sample entries for demonstration purposes. Additional visiting specialists support Dermatology, Dental Care, and Diagnostics.</em>
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         6. WHY CHOOSE US SECTION
+         HOW TO UPDATE: Edit titles and short descriptions in each feature card.
+    ========================================================================== -->
+    <section class="section-padding bg-mist" id="why-choose-us">
+      <div class="container">
+        <div class="text-center section-header mx-auto mb-5 reveal">
+          <span class="section-eyebrow">The ClinicConnect Difference</span>
+          <h2 class="section-title mb-3">Why Families Choose Us</h2>
+          <p class="section-text">
+            Every detail of our clinic experience is built to reduce waiting room stress and give you confidence in your care.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3 reveal">
+            <div class="feature-card h-100">
+              <div class="feature-icon bg-teal-soft text-teal">
+                <i class="fa-solid fa-user-doctor" aria-hidden="true"></i>
+              </div>
+              <h3 class="h6 fw-bold mb-2">Experienced Professionals</h3>
+              <p class="text-secondary small mb-0">
+                Board-certified doctors and caring nursing staff delivering thoughtful, guideline-backed treatment.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3 reveal reveal-delay-1">
+            <div class="feature-card h-100">
+              <div class="feature-icon bg-sky-soft text-sky">
+                <i class="fa-solid fa-calendar-days" aria-hidden="true"></i>
+              </div>
+              <h3 class="h6 fw-bold mb-2">Easy Appointment Booking</h3>
+              <p class="text-secondary small mb-0">
+                Submit your preferred department, doctor, and time slot in under two minutes with our intake form.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3 reveal reveal-delay-2">
+            <div class="feature-card h-100">
+              <div class="feature-icon bg-teal-soft text-teal">
+                <i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i>
+              </div>
+              <h3 class="h6 fw-bold mb-2">Patient-Friendly Setting</h3>
+              <p class="text-secondary small mb-0">
+                Bright, spotless spaces, welcoming reception support, and respectful scheduling that values your time.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3 reveal reveal-delay-3">
+            <div class="feature-card h-100">
+              <div class="feature-icon bg-sky-soft text-sky">
+                <i class="fa-solid fa-file-invoice-dollar" aria-hidden="true"></i>
+              </div>
+              <h3 class="h6 fw-bold mb-2">Affordable &amp; Transparent</h3>
+              <p class="text-secondary small mb-0">
+                Fair consultation fees and clear diagnostic cost estimates shared upfront with no hidden surprises.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         7. APPOINTMENT BOOKING / PATIENT INTAKE SECTION
+         HOW TO UPDATE: Update department options, doctor options, and time
+         slots below. If you change doctor names or departments here, update
+         the matching mapping inside js/script.js as well.
+         NOTE: This static GitHub Pages site validates requests client-side and
+         does NOT transmit data or automatically confirm appointments.
+    ========================================================================== -->
+    <section class="section-padding bg-white" id="book-appointment">
+      <div class="container">
+        <div class="text-center section-header mx-auto mb-5 reveal">
+          <span class="section-eyebrow">Patient Intake</span>
+          <h2 class="section-title mb-3">Request an Appointment</h2>
+          <p class="section-text">
+            Share your preferred specialty and schedule below. Our front-desk team will review doctor availability and follow up to confirm your visit.
+          </p>
+        </div>
+
+        <div class="booking-shell shadow-sm reveal" id="bookingShell">
+          <div class="row g-0">
+            <!-- Left Info Panel -->
+            <div class="col-lg-5 booking-info-panel p-4 p-xl-5 d-flex flex-column justify-content-between">
+              <div>
+                <span class="badge-panel mb-3">Quick Intake Process</span>
+                <h3 class="h4 fw-bold text-white mb-3">What Happens Next?</h3>
+                <p class="text-white-75 small mb-4">
+                  Completing this intake form helps us prepare for your consultation and assign the right specialist.
+                </p>
+
+                <div class="step-list mb-4">
+                  <div class="step-item d-flex gap-3 mb-3">
+                    <span class="step-num">1</span>
+                    <div>
+                      <strong class="d-block text-white small">Submit Your Request</strong>
+                      <span class="text-white-75 extra-small">Select your department, doctor, and preferred date &amp; time.</span>
+                    </div>
+                  </div>
+                  <div class="step-item d-flex gap-3 mb-3">
+                    <span class="step-num">2</span>
+                    <div>
+                      <strong class="d-block text-white small">Availability Review</strong>
+                      <span class="text-white-75 extra-small">Our reception desk checks live clinic schedules (Mon–Sat).</span>
+                    </div>
+                  </div>
+                  <div class="step-item d-flex gap-3">
+                    <span class="step-num">3</span>
+                    <div>
+                      <strong class="d-block text-white small">Confirmation Call or Email</strong>
+                      <span class="text-white-75 extra-small">Your slot is officially confirmed only after our team contacts you.</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <div class="panel-contact-box mb-3">
+                  <div class="d-flex align-items-center gap-3 mb-2">
+                    <i class="fa-solid fa-phone text-teal-light" aria-hidden="true"></i>
+                    <div>
+                      <div class="extra-small text-white-75">Prefer calling us directly?</div>
+                      <a href="tel:+918041237890" class="text-white fw-semibold text-decoration-none">+91 80 4123 7890</a>
+                    </div>
+                  </div>
+                  <div class="d-flex align-items-center gap-3">
+                    <i class="fa-regular fa-clock text-teal-light" aria-hidden="true"></i>
+                    <div class="extra-small text-white-75">Mon–Fri: 8:30 AM – 8:00 PM &bull; Sat: 9:00 AM – 5:00 PM</div>
+                  </div>
+                </div>
+                <p class="extra-small text-white-75 mb-0">
+                  <i class="fa-solid fa-circle-info me-1" aria-hidden="true"></i>
+                  Demo Notice: This static intake form validates locally in your browser. For medical emergencies, please call local emergency services immediately.
+                </p>
+              </div>
+            </div>
+
+            <!-- Right Form Panel -->
+            <div class="col-lg-7 p-4 p-xl-5 bg-white">
+              <!-- Error Summary Banner (shown only on invalid submit attempt) -->
+              <div class="alert alert-danger d-none mb-4" role="alert" id="formErrorBanner" aria-live="assertive">
+                <i class="fa-solid fa-triangle-exclamation me-2" aria-hidden="true"></i>
+                <span id="formErrorBannerText">Please correct the highlighted fields below before submitting.</span>
+              </div>
+
+              <!-- Success / Intake Received Card (shown after valid submission) -->
+              <div class="success-card d-none" id="formSuccessCard" role="status" aria-live="polite" tabindex="-1">
+                <div class="success-icon mb-3">
+                  <i class="fa-solid fa-clipboard-check" aria-hidden="true"></i>
+                </div>
+                <span class="success-pill mb-2">Request Received &bull; Pending Confirmation</span>
+                <h3 class="h4 fw-bold text-ink mb-2">Thank You! Your Request Has Been Submitted</h3>
+                <p class="text-secondary small mb-3">
+                  Please note: <strong>your appointment is not yet confirmed.</strong> Our clinic reception team will review availability and contact you to confirm your final time slot.
+                </p>
+
+                <div class="summary-box mb-4">
+                  <div class="d-flex justify-content-between align-items-center pb-2 mb-2 border-bottom">
+                    <span class="small text-secondary fw-semibold">Reference ID</span>
+                    <span class="badge bg-teal-soft text-teal font-monospace px-3 py-2" id="summaryRefId">CC-0000</span>
+                  </div>
+                  <div class="row g-2 small">
+                    <div class="col-sm-6"><span class="text-secondary d-block">Patient</span><strong id="summaryName">-</strong></div>
+                    <div class="col-sm-6"><span class="text-secondary d-block">Department</span><strong id="summaryDept">-</strong></div>
+                    <div class="col-sm-6"><span class="text-secondary d-block">Preferred Doctor</span><strong id="summaryDoctor">-</strong></div>
+                    <div class="col-sm-6"><span class="text-secondary d-block">Preferred Date &amp; Time</span><strong id="summarySlot">-</strong></div>
+                    <div class="col-sm-6"><span class="text-secondary d-block">Email</span><strong id="summaryEmail">-</strong></div>
+                    <div class="col-sm-6"><span class="text-secondary d-block">Phone</span><strong id="summaryPhone">-</strong></div>
+                  </div>
+                </div>
+
+                <div class="demo-disclaimer small mb-4">
+                  <i class="fa-solid fa-flask me-2 text-sky" aria-hidden="true"></i>
+                  <strong>Static Demo Note:</strong> This site is hosted on GitHub Pages without a backend server, so no real email/SMS was sent and no personal data was stored externally.
+                </div>
+
+                <button type="button" class="btn btn-outline-teal" id="submitAnotherBtn">
+                  <i class="fa-solid fa-rotate-left me-2" aria-hidden="true"></i>Submit Another Request
+                </button>
+              </div>
+
+              <!-- Patient Intake Form -->
+              <form id="appointmentForm" novalidate>
+                <div class="row g-3">
+                  <!-- Patient Name -->
+                  <div class="col-md-6">
+                    <label for="patientName" class="form-label">Patient Full Name <span class="text-danger">*</span></label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="patientName"
+                      name="patientName"
+                      placeholder="e.g., Aarav Kapoor"
+                      autocomplete="name"
+                      required
+                    />
+                    <div class="invalid-feedback" id="patientNameError">Please enter the patient’s full name (at least 2 characters).</div>
+                  </div>
+
+                  <!-- Email -->
+                  <div class="col-md-6">
+                    <label for="patientEmail" class="form-label">Email Address <span class="text-danger">*</span></label>
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="patientEmail"
+                      name="patientEmail"
+                      placeholder="you@example.com"
+                      autocomplete="email"
+                      required
+                    />
+                    <div class="invalid-feedback" id="patientEmailError">Please enter a valid email address.</div>
+                  </div>
+
+                  <!-- Phone -->
+                  <div class="col-md-6">
+                    <label for="patientPhone" class="form-label">Phone Number <span class="text-danger">*</span></label>
+                    <input
+                      type="tel"
+                      class="form-control"
+                      id="patientPhone"
+                      name="patientPhone"
+                      placeholder="+91 98765 43210"
+                      autocomplete="tel"
+                      required
+                    />
+                    <div class="invalid-feedback" id="patientPhoneError">Please enter a valid phone number (10–15 digits).</div>
+                  </div>
+
+                  <!-- Medical Department -->
+                  <div class="col-md-6">
+                    <label for="department" class="form-label">Medical Department <span class="text-danger">*</span></label>
+                    <select class="form-select" id="department" name="department" required>
+                      <option value="">Select department...</option>
+                      <option value="General Consultation">General Consultation</option>
+                      <option value="Cardiology">Cardiology</option>
+                      <option value="Dermatology">Dermatology</option>
+                      <option value="Pediatrics">Pediatrics</option>
+                      <option value="Dental Care">Dental Care</option>
+                      <option value="Diagnostic Services">Diagnostic Services</option>
+                    </select>
+                    <div class="invalid-feedback" id="departmentError">Please select a medical department.</div>
+                  </div>
+
+                  <!-- Preferred Doctor -->
+                  <div class="col-md-12">
+                    <label for="preferredDoctor" class="form-label">Preferred Doctor <span class="text-danger">*</span></label>
+                    <select class="form-select" id="preferredDoctor" name="preferredDoctor" required>
+                      <option value="">Select a doctor or choose any specialist...</option>
+                      <option value="Any Available Specialist">Any Available Specialist</option>
+                      <option value="Dr. Ananya Sharma">Dr. Ananya Sharma — Cardiology</option>
+                      <option value="Dr. Rohan Mehta">Dr. Rohan Mehta — General Consultation</option>
+                      <option value="Dr. Priya Nair">Dr. Priya Nair — Pediatrics</option>
+                    </select>
+                    <div class="form-text small" id="doctorHelperText">Tip: Selecting a named doctor automatically aligns the department.</div>
+                    <div class="invalid-feedback" id="preferredDoctorError">Please select a preferred doctor or “Any Available Specialist”.</div>
+                  </div>
+
+                  <!-- Appointment Date -->
+                  <div class="col-md-6">
+                    <label for="appointmentDate" class="form-label">Preferred Date <span class="text-danger">*</span></label>
+                    <input
+                      type="date"
+                      class="form-control"
+                      id="appointmentDate"
+                      name="appointmentDate"
+                      required
+                    />
+                    <div class="invalid-feedback" id="appointmentDateError">Please select today or a future clinic day (Mon–Sat).</div>
+                  </div>
+
+                  <!-- Preferred Time -->
+                  <div class="col-md-6">
+                    <label for="appointmentTime" class="form-label">Preferred Time <span class="text-danger">*</span></label>
+                    <select class="form-select" id="appointmentTime" name="appointmentTime" required>
+                      <option value="">Select time slot...</option>
+                      <option value="09:00 AM">09:00 AM — Morning</option>
+                      <option value="10:30 AM">10:30 AM — Morning</option>
+                      <option value="12:00 PM">12:00 PM — Midday</option>
+                      <option value="02:30 PM">02:30 PM — Afternoon</option>
+                      <option value="04:00 PM">04:00 PM — Afternoon</option>
+                      <option value="05:30 PM">05:30 PM — Evening</option>
+                      <option value="07:00 PM">07:00 PM — Evening (Mon–Fri)</option>
+                    </select>
+                    <div class="invalid-feedback" id="appointmentTimeError">Please select a preferred appointment time.</div>
+                  </div>
+
+                  <!-- Message -->
+                  <div class="col-12">
+                    <div class="d-flex justify-content-between align-items-center">
+                      <label for="patientMessage" class="form-label mb-1">Message / Reason for Visit <span class="text-muted fw-normal">(Optional)</span></label>
+                      <span class="extra-small text-muted" id="messageCharCount">0 / 500</span>
+                    </div>
+                    <textarea
+                      class="form-control"
+                      id="patientMessage"
+                      name="patientMessage"
+                      rows="3"
+                      maxlength="500"
+                      placeholder="Briefly describe symptoms, checkup goals, or questions for the doctor..."
+                    ></textarea>
+                    <div class="invalid-feedback" id="patientMessageError">Please keep your message under 500 characters.</div>
+                  </div>
+
+                  <!-- Submit Button -->
+                  <div class="col-12 pt-2">
+                    <button type="submit" class="btn btn-primary-teal btn-lg w-100">
+                      <i class="fa-solid fa-paper-plane me-2" aria-hidden="true"></i>Submit Appointment Request
+                    </button>
+                    <p class="text-center extra-small text-muted mt-2 mb-0">
+                      Submitting sends a request only — appointments are confirmed by our staff after reviewing availability.
+                    </p>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         8. CONTACT SECTION
+         HOW TO UPDATE: Edit the sample address, phone number, email address,
+         opening hours, and OpenStreetMap embed coordinates below.
+    ========================================================================== -->
+    <section class="section-padding bg-mist" id="contact">
+      <div class="container">
+        <div class="text-center section-header mx-auto mb-5 reveal">
+          <span class="section-eyebrow">Visit or Reach Us</span>
+          <h2 class="section-title mb-3">Contact ClinicConnect</h2>
+          <p class="section-text">
+            Conveniently located with easy parking and accessible facilities. Call, email, or visit us during clinic hours.
+          </p>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <!-- Contact Details Column -->
+          <div class="col-lg-5 reveal">
+            <div class="contact-card h-100 p-4 d-flex flex-column gap-4">
+              <!-- Address -->
+              <div class="d-flex align-items-start gap-3">
+                <div class="contact-icon bg-teal-soft text-teal">
+                  <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                </div>
+                <div>
+                  <h3 class="h6 fw-bold mb-1">Clinic Address</h3>
+                  <p class="text-secondary small mb-0">
+                    42 Wellness Avenue, Koramangala 4th Block<br />
+                    Bengaluru, Karnataka 560034<br />
+                    <span class="extra-small text-muted">(Sample clinic address)</span>
+                  </p>
+                </div>
+              </div>
+
+              <!-- Phone -->
+              <div class="d-flex align-items-start gap-3">
+                <div class="contact-icon bg-sky-soft text-sky">
+                  <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                </div>
+                <div>
+                  <h3 class="h6 fw-bold mb-1">Phone</h3>
+                  <a href="tel:+918041237890" class="contact-link small d-block">+91 80 4123 7890</a>
+                  <span class="extra-small text-muted">Front desk &amp; appointment requests</span>
+                </div>
+              </div>
+
+              <!-- Email -->
+              <div class="d-flex align-items-start gap-3">
+                <div class="contact-icon bg-teal-soft text-teal">
+                  <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                </div>
+                <div>
+                  <h3 class="h6 fw-bold mb-1">Email</h3>
+                  <a href="mailto:care@clinicconnect-demo.example" class="contact-link small d-block">care@clinicconnect-demo.example</a>
+                  <span class="extra-small text-muted">General inquiries (sample email)</span>
+                </div>
+              </div>
+
+              <!-- Opening Hours -->
+              <div class="hours-box mt-auto">
+                <div class="d-flex align-items-center gap-2 mb-3">
+                  <i class="fa-regular fa-clock text-teal" aria-hidden="true"></i>
+                  <h3 class="h6 fw-bold mb-0">Opening Hours</h3>
+                </div>
+                <ul class="list-unstyled small mb-0 hours-list">
+                  <li><span>Monday – Friday</span><strong>8:30 AM – 8:00 PM</strong></li>
+                  <li><span>Saturday</span><strong>9:00 AM – 5:00 PM</strong></li>
+                  <li><span>Sunday</span><strong class="text-danger-soft">Closed (Emergency Only)</strong></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Map Column -->
+          <div class="col-lg-7 reveal reveal-delay-1">
+            <div class="map-card h-100 d-flex flex-column">
+              <div class="map-frame flex-grow-1">
+                <iframe
+                  title="ClinicConnect Sample Location Map — Koramangala, Bengaluru"
+                  src="https://www.openstreetmap.org/export/embed.html?bbox=77.6140%2C12.9275%2C77.6380%2C12.9425&amp;layer=mapnik&amp;marker=12.9352%2C77.6245"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <div class="map-footer d-flex flex-wrap justify-content-between align-items-center gap-2 p-3">
+                <div class="small">
+                  <i class="fa-solid fa-car text-teal me-2" aria-hidden="true"></i>
+                  <strong>Koramangala 4th Block</strong> &bull; <span class="text-muted">Wheelchair accessible &amp; patient parking</span>
+                </div>
+                <a
+                  href="https://www.openstreetmap.org/?mlat=12.9352&amp;mlon=77.6245#map=15/12.9352/77.6245"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-sm btn-outline-teal"
+                >
+                  Open Larger Map <i class="fa-solid fa-arrow-up-right-from-square ms-1" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       9. FOOTER
+       HOW TO UPDATE: Update clinic description, contact info, social profile
+       URLs (data-social-label / href), and copyright notice below.
+  ========================================================================== -->
+  <footer class="site-footer pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4 pb-4 footer-top">
+        <!-- Brand Column -->
+        <div class="col-lg-4">
+          <a class="d-inline-flex align-items-center gap-2 text-decoration-none mb-3" href="#home" aria-label="ClinicConnect Home">
+            <svg viewBox="0 0 40 40" width="34" height="34" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="footBrandGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#14B8A6"/>
+                  <stop offset="100%" stop-color="#38BDF8"/>
+                </linearGradient>
+              </defs>
+              <rect width="40" height="40" rx="11" fill="url(#footBrandGrad)"/>
+              <path d="M16.5 9.5h7v7h7v7h-7v7h-7v-7h-7v-7h7v-7z" fill="#FFFFFF"/>
+              <path d="M10.5 20h4.5l2.2-4.2 3.1 8.4 2.2-4.2h7" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="footer-brand">Clinic<span>Connect</span></span>
+          </a>
+          <p class="footer-text small mb-3">
+            Modern, compassionate outpatient care built around clear communication, trusted specialists, and convenient online appointment requests.
+          </p>
+          <div class="d-flex gap-2">
+            <button type="button" class="social-btn" data-social="Facebook" aria-label="ClinicConnect on Facebook">
+              <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+            </button>
+            <button type="button" class="social-btn" data-social="Instagram" aria-label="ClinicConnect on Instagram">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </button>
+            <button type="button" class="social-btn" data-social="LinkedIn" aria-label="ClinicConnect on LinkedIn">
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+            </button>
+            <button type="button" class="social-btn" data-social="YouTube" aria-label="ClinicConnect on YouTube">
+              <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Navigation Links -->
+        <div class="col-6 col-md-4 col-lg-2">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="list-unstyled footer-links mb-0">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#doctors">Our Doctors</a></li>
+            <li><a href="#book-appointment">Book Appointment</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Services Links -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <h4 class="footer-heading">Departments</h4>
+          <ul class="list-unstyled footer-links mb-0">
+            <li><button type="button" class="footer-service-btn" data-book-service="General Consultation">General Consultation</button></li>
+            <li><button type="button" class="footer-service-btn" data-book-service="Cardiology">Cardiology</button></li>
+            <li><button type="button" class="footer-service-btn" data-book-service="Dermatology">Dermatology</button></li>
+            <li><button type="button" class="footer-service-btn" data-book-service="Pediatrics">Pediatrics</button></li>
+            <li><button type="button" class="footer-service-btn" data-book-service="Dental Care">Dental Care</button></li>
+            <li><button type="button" class="footer-service-btn" data-book-service="Diagnostic Services">Diagnostic Services</button></li>
+          </ul>
+        </div>
+
+        <!-- Contact Summary -->
+        <div class="col-md-4 col-lg-3">
+          <h4 class="footer-heading">Contact Info</h4>
+          <ul class="list-unstyled footer-contact mb-0 small">
+            <li class="d-flex gap-2 mb-2">
+              <i class="fa-solid fa-location-dot mt-1" aria-hidden="true"></i>
+              <span>42 Wellness Avenue, Koramangala 4th Block, Bengaluru 560034</span>
+            </li>
+            <li class="d-flex gap-2 mb-2">
+              <i class="fa-solid fa-phone mt-1" aria-hidden="true"></i>
+              <a href="tel:+918041237890">+91 80 4123 7890</a>
+            </li>
+            <li class="d-flex gap-2 mb-2">
+              <i class="fa-solid fa-envelope mt-1" aria-hidden="true"></i>
+              <a href="mailto:care@clinicconnect-demo.example">care@clinicconnect-demo.example</a>
+            </li>
+            <li class="d-flex gap-2">
+              <i class="fa-regular fa-clock mt-1" aria-hidden="true"></i>
+              <span>Mon–Fri 8:30 AM–8:00 PM &bull; Sat 9 AM–5 PM</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom pt-3 d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 small">
+        <p class="mb-0">&copy; <span id="currentYear">2026</span> ClinicConnect. All rights reserved.</p>
+        <p class="mb-0 text-white-50">Demo Clinic Website &bull; 3SVK Cohort 6 Screening Project (Track A)</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Subtle Toast Notification (used for demo social buttons & quick-fill feedback) -->
+  <div class="clinic-toast" id="clinicToast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Bootstrap 5.3.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+  <!-- Custom Application Script -->
+  <script src="js/script.js"></script>
+</body>
+</html>
